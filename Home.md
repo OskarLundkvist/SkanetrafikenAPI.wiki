@@ -45,7 +45,7 @@ Friday
 Responsibilities
  
 Product Owner
-- Svante Richter
+
 Scrum Master
 - Erik Hassel
 
